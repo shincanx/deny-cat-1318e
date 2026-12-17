@@ -1,0 +1,1 @@
+Build entry 2 for make.fun bounty Deny Everything: The Cat on the Keyboard (u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7): main.py copies cat.png beside it to entry.png in $MAKEFUN_OUTPUT_DIR, plus README with live make.fun badges, LICENSE MIT, and prompt.txt.
